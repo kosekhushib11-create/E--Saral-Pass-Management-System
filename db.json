@@ -1,0 +1,57 @@
+{
+  "admins": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123"
+    }
+  ],
+  "Categories": [
+    {
+      "id": "1",
+      "name": "Student Pass",
+      "categoryProof": [
+        "Bonafide Certificate",
+        "Passport Size Photo"
+      ],
+      "identityProof": [
+        "Aadhaar Card"
+      ],
+      "addressProof": [
+        "Electricity Bill"
+      ],
+      "yearly": "1000",
+      "halfYearly": "500",
+      "quarterly": "300",
+      "monthly": "300"
+    },
+    {
+      "id": "2",
+      "name": "Senior Citizen Pass",
+      "categoryProof": [
+        "Passport Size Photo",
+        "Disability Certificate",
+        "Senior Citizen Proof"
+      ],
+      "identityProof": [
+        "Aadhaar Card"
+      ],
+      "addressProof": [
+        "Electricity Bill"
+      ],
+      "yearly": "1000",
+      "halfYearly": "400",
+      "quarterly": "200",
+      "monthly": "200"
+    },
+    {
+      "id": "3",
+      "name": "General Pass"
+    },
+    {
+      "name": "Women Pass",
+      "id": "VU1XpPs6KR0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
